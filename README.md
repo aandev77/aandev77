@@ -12,7 +12,7 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0D47A1&height=2&section=footer"/>
 </p>
-## ⚡ About Me
+⚡ About Me
 
 > *"Aspiring developer — constantly learning and improving"*
 
@@ -24,7 +24,7 @@
 
 ---
 
-## 🌐 Connect With Me  
+🌐 Connect With Me  
 
 <p align="center">
   <a href="https://linkedin.com/" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" width="45" /></a>
@@ -34,7 +34,7 @@
 
 ---
 
-## 🧰 Tech Stack  
+🧰 Tech Stack  
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,tailwind,mongodb,postgres,vercel,sqlite,mysql,firebase,github,figma,php,python,laravel" />
@@ -56,7 +56,7 @@
 
 ---
 
-## ⚔️ Vision Statement
+⚔️ Vision Statement
 
 > *“Empowering a generation to innovate and change the world though  technology”*  
 
