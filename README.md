@@ -50,12 +50,6 @@
 
 ---
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=advay77&layout=compact&theme=tokyonight&hide_border=true" width="50%" />
-</p>
-
----
-
 ⚔️ Vision Statement
 
 > *“Empowering a generation to innovate and change the world though  technology”*  
