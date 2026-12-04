@@ -16,15 +16,15 @@
 
 > *"Aspiring developer — constantly learning and improving"*
 
-- 🧠 **Name:** *Parhan Aan Hasbulloh*  
-- 💼 **Internships:** *Informatics Student*
-- 💵 **Freelancer:** 7+ projects delivered, including clients from different domains. 
-- 🛠️ **Focus Areas:** Full Stack, Problem Solving
-- 💣 **Quotes:** The Heart Of Engineering Is "Not Calculation"  But It Is "Problem Solving"  
+- **Name:** *Parhan Aan Hasbulloh*  
+- **Internships:** *Informatics Student*
+- **Freelancer:** 7+ projects delivered, including clients from different domains. 
+- **Focus Areas:** Full Stack, Problem Solving
+- **Quotes:** The Heart Of Engineering Is "Not Calculation"  But It Is "Problem Solving"  
 
 ---
 
-🌐 Connect With Me  
+Connect With Me  
 
 <p align="center">
   <a href="https://linkedin.com/" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" width="45" /></a>
@@ -34,7 +34,7 @@
 
 ---
 
-🧰 Tech Stack  
+Tech Stack  
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,tailwind,mongodb,postgres,vercel,sqlite,mysql,firebase,github,figma,php,python,laravel" />
@@ -46,11 +46,11 @@
   <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
 </div>
 
-> 🧠 See all projects at my [🌐 **Portfolio**](https://portofolio-aandev77s-projects.vercel.app/)
+> See all projects at my [🌐 **Portfolio**](https://portofolio-aandev77s-projects.vercel.app/)
 
 ---
 
-⚔️ Vision Statement
+Vision Statement
 
 > *“Empowering a generation to innovate and change the world though  technology”*  
 
