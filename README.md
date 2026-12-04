@@ -12,7 +12,7 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0D47A1&height=2&section=footer"/>
 </p>
-⚡ About Me
+About Me
 
 > *"Aspiring developer — constantly learning and improving"*
 
