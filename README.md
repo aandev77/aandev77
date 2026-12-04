@@ -43,7 +43,7 @@
 
 ---
 
-> See all projects at my [**Portfolio**](https://portofolio-aandev77s-projects.vercel.app/)
+> See all projects at my [**Portfolio**](https://cardporto.vercel.app/)
 
 ---
 
