@@ -30,7 +30,7 @@
 <p align="center">
   <a href="https://linkedin.com/" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" width="45" alt="LinkedIn" /></a>
   <a href="https://instagram.com/07nt7nol7" target="_blank"><img src="https://skillicons.dev/icons?i=instagram" width="45" alt="Instagram" /></a>
-  <a href="https://portofolio-aandev77s-projects.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-0D47A1?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://cardporto.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-0D47A1?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 </p>
 
 ---
