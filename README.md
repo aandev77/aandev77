@@ -20,7 +20,7 @@
 - **Name:** Farhan Aan Hasbulloh
 - **Education:** Informatics Student
 - **Freelancer:** 7+ projects delivered, including clients from different domains
-- **Focus Areas:** Full Stack, Problem Solving
+- **Focus Areas:** Full Stack Dev, Problem Solving, Web Developer
 - **Quote:** The heart of engineering is not calculation, but problem solving
 
 ---
