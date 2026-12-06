@@ -15,7 +15,7 @@
 
 ## About Me
 
-> *"Aspiring developer — constantly learning and improving"*
+> *"Aspiring developer - constantly learning and improving"*
 
 - **Name:** Farhan Aan Hasbulloh
 - **Education:** Informatics Student
